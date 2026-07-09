@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Heirloom",
+  "description": "A cozy, aesthetic recipe organizer featuring AI assistance, pantry search, and customizable themes for your personal digital cookbook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

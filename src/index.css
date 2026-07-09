@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Quicksand", sans-serif;
+  --font-mono: "Special Elite", Courier, monospace;
+
+  --color-cream-50: #fdfcf9;
+  --color-cream-100: #faf7f0;
+  --color-cream-200: #f4edd8;
+  --color-cream-300: #ebdcb9;
+  --color-cream-400: #e0ca94;
+  --color-cream-800: #423724;
+  --color-cream-900: #2c2417;
+
+  --color-sage-50: #f4f7f4;
+  --color-sage-100: #e6ede6;
+  --color-sage-200: #ccdacc;
+  --color-sage-600: #5d7e5d;
+  --color-sage-800: #2f432f;
+
+  --color-terracotta-50: #fdf5f2;
+  --color-terracotta-100: #faebe5;
+  --color-terracotta-200: #f5d4c8;
+  --color-terracotta-600: #c9623b;
+  --color-terracotta-800: #6b311b;
+
+  --color-rose-50: #fdf4f5;
+  --color-rose-100: #fbe6eb;
+  --color-rose-200: #f6ccd6;
+  --color-rose-600: #c8536d;
+  --color-rose-800: #662231;
+
+  --color-peach-50: #fff9f5;
+  --color-peach-100: #fff0e6;
+  --color-peach-200: #ffd8bf;
+  --color-peach-600: #e67d3e;
+  --color-peach-800: #7a3a14;
+}
+
+/* Custom scrollbar to match cozy aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-cream-300);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-cream-400);
+}
+
+body {
+  font-family: var(--font-sans);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.vintage-paper {
+  background-image: radial-gradient(#d8ccb4 0.5px, transparent 0.5px), radial-gradient(#d8ccb4 0.5px, #faf7f0 0.5px);
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+}
+
+.vintage-grid {
+  background-size: 24px 24px;
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+}
+
+.lined-paper {
+  background-size: 100% 2rem;
+  background-image: linear-gradient(transparent 95%, rgba(100, 149, 237, 0.15) 95%);
+  line-height: 2rem;
+}
